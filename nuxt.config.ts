@@ -10,7 +10,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       meta: [
-        { name: 'author', content: [packageJSON.author].filter(Boolean).join(', ') },
+        {
+          name: 'author',
+          content: [packageJSON.author].filter(Boolean).join(', '),
+        },
         { name: 'color-scheme', content: 'light dark' },
         { 'name': 'generator', 'content': `${pascal(packageJSON.name)} ${packageJSON.version}`, 'data-github-repo': packageJSON.homepage },
         { name: 'mobile-web-app-capable', content: 'yes' },
@@ -56,7 +59,12 @@ export default defineNuxtConfig({
   ],
 
   pages: {
-    pattern: ['**/*.vue', '!**/components/**', '!**/data/**', '!**/validators/**'],
+    pattern: [
+      '**/*.vue',
+      '!**/components/**',
+      '!**/data/**',
+      '!**/validators/**',
+    ],
   },
 
   site: {
